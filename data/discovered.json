@@ -1,5 +1,5 @@
 {
-  "lastSuccessfulSync": "2026-11-15T06:51:17.859Z",
+  "lastSuccessfulSync": "2026-11-29T07:43:45.949Z",
   "repositories": [
     {
       "name": "aboutMe",
@@ -16,6 +16,14 @@
       "customDomain": null,
       "urlSource": "pages-api",
       "source": "https://github.com/hilt21/ai-native-lexicon"
+    },
+    {
+      "name": "pm-workbench",
+      "description": "",
+      "pagesUrl": "https://hilt21.github.io/pm-workbench/",
+      "customDomain": null,
+      "urlSource": "pages-api",
+      "source": "https://github.com/hilt21/pm-workbench"
     },
     {
       "name": "Procedural-Effects-Lab",
@@ -35,6 +43,11 @@
     }
   ],
   "candidates": [
+    {
+      "repo": "pm-workbench",
+      "url": "https://hilt21.github.io/pm-workbench/",
+      "visible": false
+    },
     {
       "repo": "Quiz410",
       "url": "https://hilt21.github.io/Quiz410/",
