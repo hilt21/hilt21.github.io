@@ -1,5 +1,5 @@
 {
-  "lastSuccessfulSync": "2026-11-29T07:43:45.949Z",
+  "lastSuccessfulSync": "2026-12-03T11:48:17.569Z",
   "repositories": [
     {
       "name": "aboutMe",
@@ -43,11 +43,6 @@
     }
   ],
   "candidates": [
-    {
-      "repo": "pm-workbench",
-      "url": "https://hilt21.github.io/pm-workbench/",
-      "visible": false
-    },
     {
       "repo": "Quiz410",
       "url": "https://hilt21.github.io/Quiz410/",
