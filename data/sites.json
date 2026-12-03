@@ -55,7 +55,7 @@
       "name": "State of Rail",
       "description": "追踪制动、转向架与整车工程，把零散行业信号连接为研究地图。",
       "category": "rail",
-      "url": "https://state-of-rail.dewyfinch8.chatgpt.site/",
+      "url": "https://state-of-rail.toby-lotus.chatgpt.site/",
       "visible": true,
       "order": 1,
       "featured": true,
@@ -105,6 +105,69 @@
       "visible": true,
       "order": 9,
       "access": "需授权"
+    },
+    {
+      "id": "cad-datasets",
+      "name": "CAD Datasets Index",
+      "description": "索引公开 CAD 数据集，帮助定位工程设计数据。",
+      "category": "rail",
+      "url": "https://github.com/hilt21/CAD-Datasets-Index",
+      "visible": true,
+      "order": 10,
+      "repo": "CAD-Datasets-Index",
+      "linkLabel": "查看源码"
+    },
+    {
+      "id": "design-library",
+      "name": "Design Library",
+      "description": "把网页、演示与内容创作的设计能力组织成可复用的技能库。",
+      "category": "ai",
+      "url": "https://github.com/hilt21/design-library",
+      "visible": true,
+      "order": 11,
+      "repo": "design-library",
+      "linkLabel": "查看源码"
+    },
+    {
+      "id": "fieldnotes",
+      "name": "Lu Tao · Fieldnotes",
+      "description": "公开的工程写作与案例索引。",
+      "category": "about",
+      "url": "https://fieldnotes-cost-engineering.toby-lotus.chatgpt.site",
+      "visible": true,
+      "order": 12
+    },
+    {
+      "id": "pm-workbench",
+      "name": "PM Workbench",
+      "description": "通过练习理解项目管理；从挣值管理入手。",
+      "category": "lab",
+      "url": "https://hilt21.github.io/pm-workbench/",
+      "visible": true,
+      "order": 13,
+      "repo": "pm-workbench"
+    },
+    {
+      "id": "clarity",
+      "name": "Clarity",
+      "description": "把一个决策收敛成可判断的是非问题。",
+      "category": "lab",
+      "url": "https://github.com/hilt21/Clarity",
+      "visible": true,
+      "order": 14,
+      "repo": "Clarity",
+      "linkLabel": "查看源码"
+    },
+    {
+      "id": "english-resources",
+      "name": "English Learning Resources",
+      "description": "浏览公开的英语学习资源。",
+      "category": "lab",
+      "url": "https://github.com/hilt21/english-learning-resources",
+      "visible": true,
+      "order": 15,
+      "repo": "english-learning-resources",
+      "linkLabel": "查看源码"
     }
   ]
 }

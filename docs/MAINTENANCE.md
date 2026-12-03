@@ -2,7 +2,7 @@
 
 ## Data flow
 
-Public GitHub repositories → Pages projects → Pages API or public homepage → complete snapshot → approved project list → static HTML → native GitHub Pages build.
+Public GitHub repositories → Pages projects → Pages API or public homepage → complete snapshot → approved project list + task routes → static HTML, Agent manifest and navigation text → native GitHub Pages build.
 
 External sites → approved project list.
 
@@ -34,3 +34,7 @@ Rollback: revert the change on `main`; the workflow regenerates from the reverte
 All project links are rendered as HTML. JavaScript progressively enables search, category filters, counts, reset, `/` search shortcut, Escape clearing, and scroll-to-top. The interactive SVG map uses native links. Focus styling, a skip link, screen-reader labels, and `prefers-reduced-motion` are provided. Animations carry no essential information.
 
 DM Sans is self-hosted with its OFL license and `font-display: swap`; Chinese uses the system font stack. There are no runtime Google Fonts requests. Static route art, design primitives, and project cards are authored in the repository. There is no dependency on a screenshot service or generated raster illustration.
+
+## Add or edit a task route
+
+Edit `data/routes.json` to change intent copy and ordered project IDs. Give every new public project one canonical record in `data/sites.json` and reference its ID; do not repeat metadata in routes. When hiding a project, remove its route references in the same change. See [architecture](ARCHITECTURE.md) for the Agent contract and parallel ownership.
