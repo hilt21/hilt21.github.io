@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "canonical": "https://hilt21.github.io/",
+  "scope": "Curated public activity only; not a complete repository or private-work inventory. Links can lead to separately protected sites.",
+  "profile": {
+    "name": "Lu Tao",
+    "description": "以铁路制动与车辆系统工程为主线，实践可验证的 AI 工程、技术写作与交互设计。",
+    "github": "https://github.com/hilt21",
+    "about": "https://hilt21.github.io/aboutMe/"
+  },
+  "discovery": {
+    "lastPublishedSnapshot": "2026-11-29T07:43:45.949Z",
+    "policy": "Discovery does not publish projects. Only visible curated records enter this map."
+  },
+  "routes": [
+    {
+      "id": "rail-research",
+      "code": "RAIL",
+      "title": "研究轨交制动",
+      "summary": "从行业变化走到具体工程问题。",
+      "useWhen": "需要了解线控制动、机电制动或查找 CAD 研究资料时。",
+      "page": "https://hilt21.github.io/#route-rail-research",
+      "projectIds": [
+        "state-of-rail",
+        "em-brake",
+        "cad-datasets"
+      ]
+    },
+    {
+      "id": "agent-engineering",
+      "code": "BUILD",
+      "title": "搭建 Agent",
+      "summary": "从工作流入手，再找术语、设计能力和项目。",
+      "useWhen": "需要设计 Agent 工作流、查术语、组织规则、技能与反馈时。",
+      "page": "https://hilt21.github.io/#route-agent-engineering",
+      "projectIds": [
+        "project-router",
+        "ai-native-lexicon",
+        "design-library",
+        "keplar",
+        "novacreo"
+      ]
+    },
+    {
+      "id": "read-and-connect",
+      "code": "READ",
+      "title": "阅读与了解我",
+      "summary": "看工程札记、职业背景和公开研究。",
+      "useWhen": "需要理解作者背景、寻找文章或确认观点的来源时。",
+      "page": "https://hilt21.github.io/#route-read-and-connect",
+      "projectIds": [
+        "about",
+        "fieldnotes",
+        "ai-native-lexicon",
+        "state-of-rail"
+      ]
+    },
+    {
+      "id": "use-and-experiment",
+      "code": "LAB",
+      "title": "打开实用工具",
+      "summary": "用项目管理、学习和视觉实验做点具体的事。",
+      "useWhen": "需要尝试项目管理、学习资源、轻量决策或程序化视觉实验时。",
+      "page": "https://hilt21.github.io/#route-use-and-experiment",
+      "projectIds": [
+        "pm-workbench",
+        "ai-mls",
+        "effects-lab",
+        "clarity",
+        "english-resources"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "state-of-rail",
+      "title": "State of Rail",
+      "description": "追踪制动、转向架与整车工程，把零散行业信号连接为研究地图。",
+      "category": "rail",
+      "page": "https://hilt21.github.io/#index-state-of-rail",
+      "destinations": [
+        {
+          "kind": "website",
+          "url": "https://state-of-rail.toby-lotus.chatgpt.site/",
+          "access": "public"
+        }
+      ]
+    },
+    {
+      "id": "ai-native-lexicon",
+      "title": "AI Native Lexicon",
+      "description": "给 AI 工程建立共同语言。从一个概念，走进一张知识地图。",
+      "category": "ai",
+      "page": "https://hilt21.github.io/#index-ai-native-lexicon",
+      "destinations": [
+        {
+          "kind": "website",
+          "url": "https://hilt21.github.io/ai-native-lexicon/",
+          "access": "public"
+        },
+        {
+          "kind": "repository",
+          "url": "https://github.com/hilt21/ai-native-lexicon",
+          "access": "public"
+        }
+      ]
+    },
+    {
+      "id": "effects-lab",
+      "title": "Effects Lab",
+      "description": "当公式开始发光。进入由代码构建的光、运动与数字生命。",
+      "category": "lab",
+      "page": "https://hilt21.github.io/#index-effects-lab",
+      "destinations": [
+        {
+          "kind": "website",
+          "url": "https://hilt21.github.io/Procedural-Effects-Lab/",
+          "access": "public"
+        },
+        {
+          "kind": "repository",
+          "url": "https://github.com/hilt21/Procedural-Effects-Lab",
+          "access": "public"
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "title": "About Lu Tao",
+      "description": "铁路制动与系统集成，以及可验证的 AI 工程实践。我的职业路线与持续探索。",
+      "category": "about",
+      "page": "https://hilt21.github.io/#index-about",
+      "destinations": [
+        {
+          "kind": "website",
+          "url": "https://hilt21.github.io/aboutMe/",
+          "access": "public"
+        },
+        {
+          "kind": "repository",
+          "url": "https://github.com/hilt21/aboutMe",
+          "access": "public"
+        }
+      ]
+    },
+    {
+      "id": "em-brake",
+      "title": "EM-Brake",
+      "description": "沿着能量、控制与安全，探索铁路电机械制动的下一步。",
+      "category": "rail",
+      "page": "https://hilt21.github.io/#index-em-brake",
+      "destinations": [
+        {
+          "kind": "website",
+          "url": "https://main.embrake.dev/",
+          "access": "authorization-required"
+        }
+      ]
+    },
+    {
+      "id": "project-router",
+      "title": "Project Router",
+      "description": "把个人工作流带到不同 Agent 工具。统一维护入口、规则、技能与反馈。",
+      "category": "ai",
+      "page": "https://hilt21.github.io/#index-project-router",
+      "destinations": [
+        {
+          "kind": "repository",
+          "url": "https://github.com/hilt21/project-router",
+          "access": "public"
+        }
+      ]
+    },
+    {
+      "id": "keplar",
+      "title": "KeplarOS",
+      "description": "探索多 Agent 协作，把任务、状态与执行组织成可追踪的系统。",
+      "category": "ai",
+      "page": "https://hilt21.github.io/#index-keplar",
+      "destinations": [
+        {
+          "kind": "repository",
+          "url": "https://github.com/hilt21/KeplarOS",
+          "access": "public"
+        }
+      ]
+    },
+    {
+      "id": "novacreo",
+      "title": "NovaCreo",
+      "description": "连接 CAD 与 AI，探索工程设计工作流中的确定性执行与验证。",
+      "category": "ai",
+      "page": "https://hilt21.github.io/#index-novacreo",
+      "destinations": [
+        {
+          "kind": "repository",
+          "url": "https://github.com/hilt21/NovaCreo",
+          "access": "public"
+        }
+      ]
+    },
+    {
+      "id": "ai-mls",
+      "title": "AI-MLS",
+      "description": "让每一次错题成为下一次进步的起点。从记录、理解到复习的学习循环。",
+      "category": "lab",
+      "page": "https://hilt21.github.io/#index-ai-mls",
+      "destinations": [
+        {
+          "kind": "website",
+          "url": "https://mls.embrake.dev/",
+          "access": "authorization-required"
+        },
+        {
+          "kind": "repository",
+          "url": "https://github.com/hilt21/AI-MLS",
+          "access": "public"
+        }
+      ]
+    },
+    {
+      "id": "cad-datasets",
+      "title": "CAD Datasets Index",
+      "description": "索引公开 CAD 数据集，帮助定位工程设计数据。",
+      "category": "rail",
+      "page": "https://hilt21.github.io/#index-cad-datasets",
+      "destinations": [
+        {
+          "kind": "repository",
+          "url": "https://github.com/hilt21/CAD-Datasets-Index",
+          "access": "public"
+        }
+      ]
+    },
+    {
+      "id": "design-library",
+      "title": "Design Library",
+      "description": "把网页、演示与内容创作的设计能力组织成可复用的技能库。",
+      "category": "ai",
+      "page": "https://hilt21.github.io/#index-design-library",
+      "destinations": [
+        {
+          "kind": "repository",
+          "url": "https://github.com/hilt21/design-library",
+          "access": "public"
+        }
+      ]
+    },
+    {
+      "id": "fieldnotes",
+      "title": "Lu Tao · Fieldnotes",
+      "description": "公开的工程写作与案例索引。",
+      "category": "about",
+      "page": "https://hilt21.github.io/#index-fieldnotes",
+      "destinations": [
+        {
+          "kind": "website",
+          "url": "https://fieldnotes-cost-engineering.toby-lotus.chatgpt.site",
+          "access": "public"
+        }
+      ]
+    },
+    {
+      "id": "pm-workbench",
+      "title": "PM Workbench",
+      "description": "通过练习理解项目管理；从挣值管理入手。",
+      "category": "lab",
+      "page": "https://hilt21.github.io/#index-pm-workbench",
+      "destinations": [
+        {
+          "kind": "website",
+          "url": "https://hilt21.github.io/pm-workbench/",
+          "access": "public"
+        },
+        {
+          "kind": "repository",
+          "url": "https://github.com/hilt21/pm-workbench",
+          "access": "public"
+        }
+      ]
+    },
+    {
+      "id": "clarity",
+      "title": "Clarity",
+      "description": "把一个决策收敛成可判断的是非问题。",
+      "category": "lab",
+      "page": "https://hilt21.github.io/#index-clarity",
+      "destinations": [
+        {
+          "kind": "repository",
+          "url": "https://github.com/hilt21/Clarity",
+          "access": "public"
+        }
+      ]
+    },
+    {
+      "id": "english-resources",
+      "title": "English Learning Resources",
+      "description": "浏览公开的英语学习资源。",
+      "category": "lab",
+      "page": "https://hilt21.github.io/#index-english-resources",
+      "destinations": [
+        {
+          "kind": "repository",
+          "url": "https://github.com/hilt21/english-learning-resources",
+          "access": "public"
+        }
+      ]
+    }
+  ]
+}

@@ -9,3 +9,28 @@
 @media(max-width:370px){h1{font-size:54px}}
 
 .mobile-access{display:none}.route-map>circle{pointer-events:none}@media(max-width:760px){.mobile-access{display:inline}}
+
+/* Intent router: native disclosure, independent of index filters. */
+.intent-section{padding:clamp(3rem,7vw,6rem) 0 0;scroll-margin-top:1rem}
+.intent-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
+.intent-card{border:1px solid currentColor;background:rgba(255,255,255,.32);color:inherit;min-width:0;scroll-margin-top:1rem}
+.intent-card:target,.intent-card[open]{border-color:#2643ab}
+.intent-card summary{display:grid;gap:.33rem;cursor:pointer;min-height:7.5rem;align-content:center;padding:1rem 3rem 1rem 1rem;list-style:none;position:relative}
+.intent-card summary::-webkit-details-marker{display:none}
+.intent-card summary:after{content:"+";position:absolute;right:1rem;top:1rem;font-size:1.45rem;color:#2643ab}
+.intent-card[open] summary:after{content:"−"}
+.intent-card summary strong{font-size:clamp(1.1rem,2vw,1.4rem)}
+.intent-code{color:#2643ab;letter-spacing:.12em;font-size:.8rem}
+.intent-summary,.intent-when,.intent-card li p,.agent-entry p{font-size:.95rem;line-height:1.55;margin:0}
+.intent-when{margin:0 1rem;padding-top:.75rem;border-top:1px solid #bbbccb}
+.intent-card ol{padding:0 1rem 0 2.5rem;margin:0 0 1rem}
+.intent-card li{padding:.6rem 0;border-bottom:1px solid #d2d2c7}
+.intent-card li:last-child{border-bottom:0}
+.intent-card li h3{font-size:1rem;margin:0 0 .15rem}
+.intent-card li h3 a,.route-links a{text-decoration:underline;text-underline-offset:.25em}
+.route-links{display:flex;flex-wrap:wrap;gap:.2rem .85rem;align-items:center}
+.route-links a{color:#2643ab;display:inline-flex;align-items:center;min-height:44px}
+.agent-entry{margin-top:1rem;padding:1rem;border-top:1px solid #bbbccb;border-bottom:1px solid #bbbccb;display:flex;justify-content:space-between;gap:.75rem 1rem;align-items:center;flex-wrap:wrap}
+.agent-entry p{margin-top:.3rem}
+.intent-card summary:focus-visible,.route-links a:focus-visible{outline:3px solid #2643ab;outline-offset:3px}
+@media(max-width:590px){.intent-grid{grid-template-columns:minmax(0,1fr)}.intent-card summary{min-height:6rem}header nav{flex-wrap:wrap}}

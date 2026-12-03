@@ -10,3 +10,21 @@ document.querySelector('#reset').addEventListener('click',()=>{selected='all';se
 document.addEventListener('keydown',event=>{if(event.key==='/'&&!event.ctrlKey&&!event.metaKey&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)){event.preventDefault();search.focus();}if(event.key==='Escape'&&document.activeElement===search){search.value='';render();search.blur();}});
 document.querySelector('#back-top').addEventListener('click',event=>{event.preventDefault();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});});
 tools.hidden=false;
+
+function revealIntentFromHash(){
+  const route=document.getElementById(location.hash.slice(1));
+  if(route?.matches('details.intent-card')){
+    route.open=true;
+    requestAnimationFrame(()=>route.scrollIntoView({block:'start'}));
+  }
+}
+addEventListener('hashchange',revealIntentFromHash);
+revealIntentFromHash();
+
+for (const link of document.querySelectorAll('.intent-card a[href^="#index-"]')){
+  link.addEventListener('click',()=>{
+    selected='all';
+    search.value='';
+    render();
+  });
+}

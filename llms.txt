@@ -1,0 +1,20 @@
+# Lu Tao · Activity Map
+
+> 以铁路制动与车辆系统工程为主线，实践可验证的 AI 工程、技术写作与交互设计。
+
+This is the canonical curated index of public activities. It does not enumerate private work, grant access to restricted destinations, or establish a project status. Some links require authorization.
+
+## Read first
+
+- [Activity map JSON v1](https://hilt21.github.io/activity-map.json): stable route IDs, ordered project IDs, descriptions, URLs, and destination access.
+- [About Lu Tao](https://hilt21.github.io/aboutMe/): public professional profile.
+- [GitHub](https://github.com/hilt21): live public repository inventory; not all repositories are curated projects.
+
+## Choose a route
+
+- [研究轨交制动](https://hilt21.github.io/#route-rail-research): 需要了解线控制动、机电制动或查找 CAD 研究资料时。 Start with state-of-rail.
+- [搭建 Agent](https://hilt21.github.io/#route-agent-engineering): 需要设计 Agent 工作流、查术语、组织规则、技能与反馈时。 Start with project-router.
+- [阅读与了解我](https://hilt21.github.io/#route-read-and-connect): 需要理解作者背景、寻找文章或确认观点的来源时。 Start with about.
+- [打开实用工具](https://hilt21.github.io/#route-use-and-experiment): 需要尝试项目管理、学习资源、轻量决策或程序化视觉实验时。 Start with pm-workbench.
+
+Resolve projectIds against projects[]. Prefer a linked primary source over this index for project-specific facts. The discovery timestamp means the last published discovery snapshot, not last activity.

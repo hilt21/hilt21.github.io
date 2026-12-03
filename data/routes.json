@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "name": "Lu Tao",
+    "description": "以铁路制动与车辆系统工程为主线，实践可验证的 AI 工程、技术写作与交互设计。",
+    "github": "https://github.com/hilt21",
+    "aboutProject": "about"
+  },
+  "routes": [
+    {
+      "id": "rail-research", "code": "RAIL",
+      "title": "研究轨交制动", "summary": "从行业变化走到具体工程问题。",
+      "useWhen": "需要了解线控制动、机电制动或查找 CAD 研究资料时。",
+      "projects": ["state-of-rail", "em-brake", "cad-datasets"]
+    },
+    {
+      "id": "agent-engineering", "code": "BUILD",
+      "title": "搭建 Agent", "summary": "从工作流入手，再找术语、设计能力和项目。",
+      "useWhen": "需要设计 Agent 工作流、查术语、组织规则、技能与反馈时。",
+      "projects": ["project-router", "ai-native-lexicon", "design-library", "keplar", "novacreo"]
+    },
+    {
+      "id": "read-and-connect", "code": "READ",
+      "title": "阅读与了解我", "summary": "看工程札记、职业背景和公开研究。",
+      "useWhen": "需要理解作者背景、寻找文章或确认观点的来源时。",
+      "projects": ["about", "fieldnotes", "ai-native-lexicon", "state-of-rail"]
+    },
+    {
+      "id": "use-and-experiment", "code": "LAB",
+      "title": "打开实用工具", "summary": "用项目管理、学习和视觉实验做点具体的事。",
+      "useWhen": "需要尝试项目管理、学习资源、轻量决策或程序化视觉实验时。",
+      "projects": ["pm-workbench", "ai-mls", "effects-lab", "clarity", "english-resources"]
+    }
+  ]
+}
