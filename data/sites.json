@@ -130,10 +130,10 @@
     },
     {
       "id": "fieldnotes",
-      "name": "Lu Tao · Fieldnotes",
-      "description": "公开的工程写作与案例索引。",
+      "name": "Lu Tao · 工程札记",
+      "description": "精选公开技术文章，记录智能体工程与车辆系统的设计、验证和判断。",
       "category": "about",
-      "url": "https://fieldnotes-cost-engineering.toby-lotus.chatgpt.site",
+      "url": "https://lu-tao-engineering-notes.hanyuelt.workers.dev/",
       "visible": true,
       "order": 12
     },
